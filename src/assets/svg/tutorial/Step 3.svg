@@ -1,0 +1,30 @@
+<svg width="180" height="210" viewBox="0 0 180 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_315_2941)">
+<g clip-path="url(#clip1_315_2941)">
+<mask id="stroke0_315_2941" fill="white">
+<path d="M-43.999 15H-44V15.001L-43.999 15Z"/>
+<path d="M255.999 195H256V194.999L255.999 195Z"/>
+<path d="M101 45H75V73C75 76.3333 68.3333 83.6667 55 95L53 160C77 172 99.6667 172 121 160L117 95C107.667 87 102.333 79.6667 101 73V45Z"/>
+</mask>
+<path d="M-44 15H-43.999L-44 15.001V15ZM256 195H255.999L256 194.999V195ZM75 45H101V73C102.333 79.6667 107.667 87 117 95L121 160C99.6667 172 77 172 53 160L55 95C68.3333 83.6667 75 76.3333 75 73V45Z" stroke-width="4.4" stroke="#202020" mask="url(#stroke0_315_2941)"/>
+<path d="M-44 15L-43.999 15.001M256 195L255.999 194.999M75 58H101M55 95C77 105 97.6667 105 117 95M55 151C72.9838 159.174 90.9676 160.667 108.951 155.477M108.951 155.477C111.284 154.804 113.616 154.018 115.948 153.12M108.951 155.477L105 113M108.951 155.477L109 156M115.948 153.12C117.632 152.472 119.316 151.765 121 151M115.948 153.12L113 103M115.948 153.12L116 154M98 119L101 157M44 172C78 180 114 180.333 152 173" stroke-width="2.2" stroke-linecap="round" stroke="#202020"/>
+<mask id="stroke1_315_2941" fill="white">
+<path d="M18.5148 30.2216C17.8396 15.4769 40.5522 14.0023 41.0023 30.2215C41.2273 45.7034 18.2897 45.7035 18.5148 30.2216Z"/>
+</mask>
+<path d="M18.5148 30.2216C17.8396 15.4769 40.5522 14.0023 41.0023 30.2215C41.2273 45.7034 18.2897 45.7035 18.5148 30.2216Z" stroke-width="4" stroke="#202020" mask="url(#stroke1_315_2941)"/>
+<path d="M44.506 31.1844L56.0063 31.7202" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M42.9993 23.8929L53.5 19.188" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M42 41.7197L49.152 46.1897" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M33 46.7197L35.5829 55.3989" stroke-width="2" stroke-linecap="round" stroke="black"/>
+<path d="M25 44.7197L21 52.7197" stroke-width="2" stroke-linecap="round" stroke="black"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_315_2941">
+<rect width="180" height="210" rx="12" fill="white"/>
+</clipPath>
+<clipPath id="clip1_315_2941">
+<rect width="268" height="180" fill="white" transform="translate(-44 15)"/>
+</clipPath>
+</defs>
+</svg>

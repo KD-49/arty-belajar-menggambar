@@ -5,7 +5,31 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
-    <title><%= htmlWebpackPlugin.options.title %></title>
+    <title>Arty — Ruang Belajar Menggambar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#FFFDF7',
+              artyYellow: '#FFD426',
+              artyOrange: '#FFA931',
+              artyPink: '#FF5E7E',
+              artyBlue: '#3CC8F5',
+              artyInk: '#1A1A1A'
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              display: ['"Fredoka"', 'sans-serif'],
+              hand: ['"Caveat"', 'cursive']
+            }
+          }
+        }
+      }
+    </script>
   </head>
   <body>
     <noscript>
